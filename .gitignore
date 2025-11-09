@@ -1,21 +1,23 @@
-# Node
-node_modules/
-dist/
-build/
-.env
+# Ignore all by default
+*
 
-# Logs
-*.log
-npm-debug.log*
+# Allow git to track these directories
+!client/
+!server/
+!.gitignore
+!README.md
+!package.json
+!tsconfig.json
 
-# TypeScript
-*.tsbuildinfo
+# Inside client/
+client/node_modules/
+client/dist/
+client/build/
+client/.env
 
-# MacOS
-.DS_Store
+# Inside server/
+server/node_modules/
+server/dist/
+server/build/
+server/.env
 
-# Nx & IDEs (if relevant)
-.idea/
-.vscode/
-tmp/
-.cache/
