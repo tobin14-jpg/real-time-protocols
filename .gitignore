@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+build/
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# MacOS
+.DS_Store
+
+# Nx & IDEs (if relevant)
+.idea/
+.vscode/
+tmp/
+.cache/
